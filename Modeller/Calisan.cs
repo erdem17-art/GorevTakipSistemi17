@@ -64,6 +64,6 @@ public class Calisan : IAranabilir
     public override string ToString()
     {
         int aktifIsSayisi = _atananIsler.Count(i => i.Durum != IsDurumu.Tamamlandi);
-        return $"[Çalışan #{Id}] {AdSoyad} ({Unvan}) | Toplam Atanan: {_atananIsler.Count} | Aktif: {aktifIsSayisi}";
+        return $"[Çalısan #{Id}] {AdSoyad} ({Unvan}) | Toplam Atanan: {_atananIsler.Count} | Aktif: {aktifIsSayisi}";
     }
 }
