@@ -1,0 +1,82 @@
+{
+  "ProjeAdi": "Çekirdek Platform Geliştirme",
+  "Calisanlar": [
+    {
+      "Id": 1,
+      "AdSoyad": "Ahmet Yılmaz",
+      "Unvan": "Backend Geliştirici"
+    },
+    {
+      "Id": 2,
+      "AdSoyad": "Zeynep Kaya",
+      "Unvan": "QA \u0026 Test Mühendisi"
+    },
+    {
+      "Id": 3,
+      "AdSoyad": "Mert Demir",
+      "Unvan": "Yazılım Mimarı"
+    }
+  ],
+  "IsKalemleri": [
+    {
+      "Tur": "Gorev",
+      "Id": 1,
+      "Baslik": "API Kimlik Doğrulama",
+      "Aciklama": "JWT refresh token akışı eklenecek",
+      "OlusturmaTarihi": "2026-12-09T00:01:28.8501311+03:00",
+      "Durum": 2,
+      "AtananCalisanId": 1,
+      "Oncelik": 3,
+      "KritikMi": null,
+      "Konu": null
+    },
+    {
+      "Tur": "HataKaydi",
+      "Id": 2,
+      "Baslik": "Ödeme Ekranı Çökmesi",
+      "Aciklama": "Geçersiz kart numarasında null referans hatası",
+      "OlusturmaTarihi": "2026-12-12T00:01:28.8528563+03:00",
+      "Durum": 2,
+      "AtananCalisanId": 2,
+      "Oncelik": null,
+      "KritikMi": true,
+      "Konu": null
+    },
+    {
+      "Tur": "Arastirma",
+      "Id": 3,
+      "Baslik": "Önbellek Stratejileri",
+      "Aciklama": "Redis ve bellek içi önbellek karşılaştırması",
+      "OlusturmaTarihi": "2026-11-25T00:01:28.8528872+03:00",
+      "Durum": 2,
+      "AtananCalisanId": 3,
+      "Oncelik": null,
+      "KritikMi": null,
+      "Konu": "Performans"
+    },
+    {
+      "Tur": "Gorev",
+      "Id": 4,
+      "Baslik": "Loglama Altyapısı",
+      "Aciklama": "Serilog yapılandırması tamamlanacak",
+      "OlusturmaTarihi": "2026-12-15T00:01:28.8529388+03:00",
+      "Durum": 2,
+      "AtananCalisanId": 1,
+      "Oncelik": 2,
+      "KritikMi": null,
+      "Konu": null
+    },
+    {
+      "Tur": "HataKaydi",
+      "Id": 5,
+      "Baslik": "Filtre Sıralama Hatası",
+      "Aciklama": "Tarih filtresi ters çalışıyor",
+      "OlusturmaTarihi": "2026-12-15T00:01:28.8529391+03:00",
+      "Durum": 1,
+      "AtananCalisanId": null,
+      "Oncelik": null,
+      "KritikMi": false,
+      "Konu": null
+    }
+  ]
+}
