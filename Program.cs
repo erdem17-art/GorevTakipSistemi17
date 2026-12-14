@@ -4,8 +4,20 @@ using GorevTakipSistemi.Servisler;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-var proje = new Proje("Çekirdek Platform Geliştirme");
-proje.OrnekVerileriYukle();
+const string VeriDosyasi = "veriler.json";
+
+Proje proje;
+var yuklenenProje = ProjeDeposu.JsonYukle(VeriDosyasi);
+if (yuklenenProje != null)
+{
+    proje = yuklenenProje;
+    Console.WriteLine($"'{VeriDosyasi}' dosyasından kayıtlı veriler yüklendi.");
+}
+else
+{
+    proje = new Proje("Çekirdek Platform Geliştirme");
+    proje.OrnekVerileriYukle();
+}
 
 while (true)
 {
@@ -18,6 +30,7 @@ while (true)
     Console.WriteLine("5. Ana işlem 1 (Ata)");
     Console.WriteLine("6. Ana işlem 2 (Tamamla)");
     Console.WriteLine("7. Rapor (Geciken iş kalemleri)");
+    Console.WriteLine("8. JSON olarak kaydet (veriler.json)");
     Console.WriteLine("0. Çıkış");
     Console.Write("Seçiminiz: ");
 
@@ -48,11 +61,15 @@ while (true)
             case "7":
                 GecikenlerRaporu(proje);
                 break;
+            case "8":
+                ProjeDeposu.JsonKaydet(proje, VeriDosyasi);
+                Console.WriteLine($"Veriler '{VeriDosyasi}' dosyasına başarıyla kaydedildi.");
+                break;
             case "0":
                 Console.WriteLine("Çıkış yapılıyor...");
                 return;
             default:
-                Console.WriteLine("Geçersiz menü seçimi. Lütfen 0-7 arasında bir değer girin.");
+                Console.WriteLine("Geçersiz menü seçimi. Lütfen 0-8 arasında bir değer girin.");
                 break;
         }
     }
